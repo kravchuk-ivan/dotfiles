@@ -45,9 +45,10 @@ backup() {
     did "moved existing $1 to $1.backup-$STAMP"
 }
 
-# link <path in repo> <target>: make target a symlink to the repo copy.
+# link <path in repo | absolute path> <target>: make target a symlink to it.
 link() {
-    local src="$DOTFILES/$1" dst="$2"
+    local src="$1" dst="$2"
+    case "$src" in /*) ;; *) src="$DOTFILES/$src" ;; esac
     [ "$(readlink "$dst" 2>/dev/null || true)" = "$src" ] && return 0
     backup "$dst"
     run mkdir -p "$(dirname "$dst")"
@@ -132,6 +133,11 @@ link sublime/Preferences.sublime-settings   "$APP_SUPPORT/Sublime Text/Packages/
 link "sublime/Package Control.sublime-settings" "$APP_SUPPORT/Sublime Text/Packages/User/Package Control.sublime-settings"
 link vs-code/settings.json                  "$APP_SUPPORT/Code/User/settings.json"
 link vs-code/keybindings.json               "$APP_SUPPORT/Code/User/keybindings.json"
+
+# Tools kept in their own repos under ~/sd, linked onto PATH when cloned.
+for tool in wifi-pick/wifi-pick; do
+    [ -x "$HOME/sd/$tool" ] && link "$HOME/sd/$tool" "$HOME/.local/bin/$(basename "$tool")"
+done
 
 # ~/.gitconfig stays machine-local (work identities, credential helpers) and
 # includes the shared settings.
