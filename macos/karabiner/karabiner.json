@@ -143,6 +143,7 @@
                     },
                     {
                         "description": "'left_option + m'  to 'Toggle mouse tracking + scroll speed (demo <-> fast)'",
+                        "enabled": false,
                         "manipulators": [
                             {
                                 "from": {
