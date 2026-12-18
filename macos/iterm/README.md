@@ -38,10 +38,12 @@ window are not saved back to it: change the JSON instead.
 
 `setup.sh` (run by `install.sh`, or on its own; `--dry-run` previews) links
 the profile into `~/Library/Application Support/iTerm2/DynamicProfiles/` and
-makes it the default. It also sets two global preferences: automatic update
-checks on (iTerm2 ships security fixes as point releases) and "Save
+makes it the default. It also sets three global preferences: automatic update
+checks on (iTerm2 ships security fixes as point releases), "Save
 copy/paste and command history to disk" off (it writes the last copied and
-pasted values, including any secrets, to disk). It changes nothing else.
+pasted values, including any secrets, to disk), and tabs on the left (a
+sidebar fits long titles and rich tab content when many agent sessions are
+open). It changes nothing else.
 
 The rest of the wizard's Claude Code setup stays with iTerm2, because it's
 specific to each machine or stored in iTerm2's internal formats: the Claude Code

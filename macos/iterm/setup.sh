@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Install the dotfiles iTerm2 profile and make it the default profile. Only
-# touches this profile and three iTerm2 preferences; other profiles and
+# touches this profile and four iTerm2 preferences; other profiles and
 # settings are left alone. Safe to re-run. install.sh calls it.
 #
 #   ~/dotfiles/macos/iterm/setup.sh             apply
@@ -72,3 +72,7 @@ run defaults write "$DOMAIN" SUEnableAutomaticChecks -bool true
 # Otherwise the last copied/pasted values, secrets included, are saved to disk.
 run defaults write "$DOMAIN" SavePasteHistory -bool false
 did "iTerm2: update checks on; paste history off"
+# Tabs in a sidebar on the left: room for long titles and rich tab content
+# when many agent sessions are open. 0 top, 1 bottom, 2 left.
+run defaults write "$DOMAIN" TabViewType -int 2
+did "iTerm2: tabs on the left"
