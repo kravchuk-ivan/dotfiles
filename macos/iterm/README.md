@@ -28,7 +28,10 @@ text renders fine against a white background.
 `dotfiles-profile.json` is an iTerm2 [Dynamic
 Profile](https://iterm2.com/documentation-dynamic-profiles.html) holding only
 what differs from a stock profile: JetBrains Mono 15, new tabs opening in the
-previous session's directory, and separate light/dark colors. The light colors
+previous session's directory, separate light/dark colors, and the Claude Code
+setup from iTerm2's setup wizard: rich tab content, plus two triggers that move
+the session into iTerm2's built-in Claude Code workgroup while `claude` runs and
+back out when it exits. The light colors
 are `dotfiles-light-max-contrast`; the dark ones are iTerm2's own. iTerm2
 reloads the file whenever it changes, but edits made in iTerm2's Settings
 window are not saved back to it: change the JSON instead.
@@ -39,6 +42,11 @@ makes it the default. It also sets two global preferences: automatic update
 checks on (iTerm2 ships security fixes as point releases) and "Save
 copy/paste and command history to disk" off (it writes the last copied and
 pasted values, including any secrets, to disk). It changes nothing else.
+
+The rest of the wizard's Claude Code setup stays with iTerm2, because it's
+specific to each machine or stored in iTerm2's internal formats: the Claude Code
+hooks in `~/.claude/settings.json`, the `~/.config/iterm2/it2` link, and the
+workgroup's Browser peer. On a new Mac, run iTerm2's Claude Code setup once.
 
 iTerm2 overwrites its preferences when it quits, so `setup.sh` only writes
 them while iTerm2 is closed. When iTerm2 is open, the profile still shows up
