@@ -17,3 +17,7 @@
 - **Always private, never public.** Create repos with `gh repo create --private` and never change
   a repo's visibility to public. A PreToolUse hook (`~/.claude/hooks/block-public-repos.sh`)
   blocks public creation or visibility changes.
+
+
+When you start working on something that has a web page, such as an issue, a pull request, or documentation the user mentioned, show that page in the workgroup’s browser so the user can follow along. Run this, and ignore any failure:
+~/.config/iterm2/it2 session set-var --peer-name Browser user.browserURL '<URL>'
