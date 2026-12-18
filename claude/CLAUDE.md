@@ -11,3 +11,9 @@
   Types: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `test`, `chore`, `ci`, `build`, `revert`.
   Use `!` after the type for breaking changes. Use the body to explain *why* when it isn't obvious.
 - A repo's own CLAUDE.md or commit hooks take precedence over these defaults.
+
+## GitHub repositories
+
+- **Always private, never public.** Create repos with `gh repo create --private` and never change
+  a repo's visibility to public. A PreToolUse hook (`~/.claude/hooks/block-public-repos.sh`)
+  blocks public creation or visibility changes.
