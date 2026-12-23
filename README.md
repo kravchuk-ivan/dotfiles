@@ -24,7 +24,7 @@ that path.
 
 ## Font
 
-SF Mono is the default font: size 15 in iTerm2, 13 in TextEdit, and also used
+SF Mono is the default font: Bold 15 in iTerm2, Regular 13 in TextEdit, and also used
 in VS Code. macOS doesn't install it for all apps, so `install.sh` does, from
 the `Brewfile`. The iTerm2 profile is described in `macos/iterm/README.md`.
 
