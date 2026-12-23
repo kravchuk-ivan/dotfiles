@@ -47,7 +47,21 @@ fi
 
 # iTerm2 ignores a dynamic profile whose Guid matches a regular profile's,
 # which happens if the JSON was once imported by hand in Settings.
-if defaults read "$DOMAIN" "New Bookmarks" 2>/dev/null | grep -qF "$guid"; then
+# iTerm2 saves loaded dynamic profiles in the same list, marked as dynamic, so
+# only an entry without that mark is a conflict.
+has_regular_copy() {
+    local prefs i=0 entry_guid
+    prefs=$(defaults export "$DOMAIN" - 2>/dev/null) || return 1
+    while entry_guid=$(plutil -extract "New Bookmarks.$i.Guid" raw -o - - <<<"$prefs" 2>/dev/null); do
+        if [ "$entry_guid" = "$guid" ] &&
+            [ "$(plutil -extract "New Bookmarks.$i.Is Dynamic Profile" raw -o - - <<<"$prefs" 2>/dev/null)" != true ]; then
+            return 0
+        fi
+        i=$((i + 1))
+    done
+    return 1
+}
+if has_regular_copy; then
     note "iTerm2: a regular profile has the dotfiles Guid, so the dotfiles profile is ignored."
     note "  Delete that copy in Settings > Profiles, then run this script again."
 fi
