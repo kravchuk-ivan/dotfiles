@@ -22,6 +22,13 @@ It is safe to re-run.
 The repo must live at `~/dotfiles`: the zsh config and Karabiner rules refer to
 that path.
 
+## Fonts
+
+JetBrains Mono is the default font: size 15 in iTerm2 and 13 (the NL variant,
+without ligatures) in TextEdit. VS Code uses SF Mono. `install.sh` installs
+both fonts from the `Brewfile` and sets up the iTerm2 profile
+(`macos/iterm/README.md`).
+
 ## Machine-local files
 
 These stay out of the repo, which is public:
