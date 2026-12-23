@@ -432,13 +432,13 @@ echo "APPLIED SETTING: TextEdit: plain text read encoding set to UTF-8."
 defaults write com.apple.TextEdit PlainTextEncodingForWrite -int 4
 echo "APPLIED SETTING: TextEdit: plain text write encoding set to UTF-8."
 
-# JetBrains Mono NL 13 for both rich and plain text (font-jetbrains-mono in
+# SF Mono 13 for both rich and plain text (font-sf-mono in
 # the Brewfile). TextEdit falls back to its default font if it's missing.
-defaults write com.apple.TextEdit NSFont -string "JetBrainsMonoNL-Regular"
+defaults write com.apple.TextEdit NSFont -string "SFMono-Regular"
 defaults write com.apple.TextEdit NSFontSize -int 13
-defaults write com.apple.TextEdit NSFixedPitchFont -string "JetBrainsMonoNL-Regular"
+defaults write com.apple.TextEdit NSFixedPitchFont -string "SFMono-Regular"
 defaults write com.apple.TextEdit NSFixedPitchFontSize -int 13
-echo "APPLIED SETTING: TextEdit: font set to JetBrains Mono NL 13."
+echo "APPLIED SETTING: TextEdit: font set to SF Mono 13."
 
 # Save a plain text file under the exact name typed, without adding .txt.
 defaults write com.apple.TextEdit AddExtensionToNewPlainTextFiles -bool false
