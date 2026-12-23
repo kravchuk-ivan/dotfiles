@@ -24,9 +24,18 @@ that path.
 
 ## Font
 
-SF Mono is the default font: Bold 15 in iTerm2, Regular 13 in TextEdit, and also used
-in VS Code. macOS doesn't install it for all apps, so `install.sh` does, from
-the `Brewfile`. The iTerm2 profile is described in `macos/iterm/README.md`.
+SF Mono is the default font: Bold 15 in iTerm2, Regular 13 in TextEdit, and
+also used in VS Code. macOS doesn't install it for all apps, so `install.sh`
+does, from the `Brewfile`. The iTerm2 profile is described in
+`macos/iterm/README.md`.
+
+Why SF Mono:
+
+- **Native**: Apple's own coding font, the Xcode default, matches the system UI
+- **Sturdy**: heavier strokes than JetBrains Mono, better for black on white
+- **Flexible**: six weights with italics; Menlo has two, Monaco one
+- **Unambiguous**: distinct `0O` and `1lI`
+- **Literal**: no ligatures, every character shows as typed
 
 ## Machine-local files
 
