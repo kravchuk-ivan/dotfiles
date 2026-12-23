@@ -16,8 +16,7 @@ brew "vifm"
 brew "wget"
 brew "whois"
 
-# Fonts: JetBrains Mono for iTerm2 and TextEdit, SF Mono for VS Code
-cask "font-jetbrains-mono"
+# Font: SF Mono for iTerm2, TextEdit and VS Code
 cask "font-sf-mono"
 
 # Apps. Installing a cask over an app that is already there (installed by
