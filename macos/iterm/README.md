@@ -27,7 +27,7 @@ text renders fine against a white background.
 
 `dotfiles-profile.json` is an iTerm2 [Dynamic
 Profile](https://iterm2.com/documentation-dynamic-profiles.html) holding only
-what differs from a stock profile: JetBrains Mono 15, new tabs opening in the
+what differs from a stock profile: SF Mono 15, new tabs opening in the
 previous session's directory, separate light/dark colors, and the Claude Code
 setup from iTerm2's setup wizard: rich tab content, plus two triggers that move
 the session into iTerm2's built-in Claude Code workgroup while `claude` runs and
