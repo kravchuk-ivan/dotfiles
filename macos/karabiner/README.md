@@ -54,7 +54,7 @@ live at `~/dotfiles`.
 
 | Profile | Contents |
 | --- | --- |
-| **Pro** | Active profile. 50 complex-modification rules, 5 device-specific entries. |
+| **Pro** | Active profile. 53 complex-modification rules, 5 device-specific entries. |
 | **Guest** | Deliberately empty — stock keyboard behavior for lending the machine. |
 
 Switch between them from the menu bar icon or Karabiner → Profiles.

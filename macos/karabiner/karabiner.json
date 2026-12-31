@@ -164,6 +164,49 @@
                         ]
                     },
                     {
+                        "description": "'left_option + k'  to 'Offload Chrome tabs (kill tab processes)'",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "k",
+                                    "modifiers": {
+                                        "mandatory": [
+                                            "left_option"
+                                        ]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "shell_command": "$HOME/dotfiles/macos/chrome-kill/chrome-kill.sh"
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
+                        "description": "'left_option + shift + k'  to 'Force-quit Chrome (tabs restore on reopen)'",
+                        "manipulators": [
+                            {
+                                "from": {
+                                    "key_code": "k",
+                                    "modifiers": {
+                                        "mandatory": [
+                                            "left_option",
+                                            "left_shift"
+                                        ]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "shell_command": "$HOME/dotfiles/macos/chrome-kill/chrome-kill.sh --all"
+                                    }
+                                ],
+                                "type": "basic"
+                            }
+                        ]
+                    },
+                    {
                         "description": "right_command + m to return_or_enter",
                         "manipulators": [
                             {
