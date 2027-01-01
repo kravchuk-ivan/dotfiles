@@ -13,7 +13,8 @@
 # waits; SIGKILL is carried out by the kernel, so it works however busy Chrome
 # is. Tabs survive because Chrome writes its session to disk as it goes.
 #
-# Bound in Karabiner: left_option + k (offload), left_option + shift + k (all).
+# Bound in Karabiner: ctrl + opt + cmd + k (offload), plus shift (all). Four
+# or five keys on purpose: both lose unsaved text in open tabs.
 set -u
 
 # Karabiner runs shell_command with a bare environment.

@@ -164,14 +164,16 @@
                         ]
                     },
                     {
-                        "description": "'left_option + k'  to 'Offload Chrome tabs (kill tab processes)'",
+                        "description": "'control + option + command + k'  to 'Offload Chrome tabs (kill tab processes)'",
                         "manipulators": [
                             {
                                 "from": {
                                     "key_code": "k",
                                     "modifiers": {
                                         "mandatory": [
-                                            "left_option"
+                                            "control",
+                                            "option",
+                                            "command"
                                         ]
                                     }
                                 },
@@ -185,15 +187,17 @@
                         ]
                     },
                     {
-                        "description": "'left_option + shift + k'  to 'Force-quit Chrome (tabs restore on reopen)'",
+                        "description": "'control + option + command + shift + k'  to 'Force-quit Chrome (tabs restore on reopen)'",
                         "manipulators": [
                             {
                                 "from": {
                                     "key_code": "k",
                                     "modifiers": {
                                         "mandatory": [
-                                            "left_option",
-                                            "left_shift"
+                                            "control",
+                                            "option",
+                                            "command",
+                                            "shift"
                                         ]
                                     }
                                 },
