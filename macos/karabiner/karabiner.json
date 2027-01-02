@@ -183,6 +183,24 @@
                                     }
                                 ],
                                 "type": "basic"
+                            },
+                            {
+                                "from": {
+                                    "key_code": "k",
+                                    "modifiers": {
+                                        "mandatory": [
+                                            "fn",
+                                            "option",
+                                            "command"
+                                        ]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "shell_command": "$HOME/dotfiles/macos/chrome-kill/chrome-kill.sh"
+                                    }
+                                ],
+                                "type": "basic"
                             }
                         ]
                     },
@@ -195,6 +213,25 @@
                                     "modifiers": {
                                         "mandatory": [
                                             "control",
+                                            "option",
+                                            "command",
+                                            "shift"
+                                        ]
+                                    }
+                                },
+                                "to": [
+                                    {
+                                        "shell_command": "$HOME/dotfiles/macos/chrome-kill/chrome-kill.sh --all"
+                                    }
+                                ],
+                                "type": "basic"
+                            },
+                            {
+                                "from": {
+                                    "key_code": "k",
+                                    "modifiers": {
+                                        "mandatory": [
+                                            "fn",
                                             "option",
                                             "command",
                                             "shift"
